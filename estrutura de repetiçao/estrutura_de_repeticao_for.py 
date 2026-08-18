@@ -1,0 +1,5 @@
+computador = ['processador ','teclado','mouse']
+
+for item in computador: 
+if item == 'processador':
+    print(computador[0])
